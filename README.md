@@ -2,11 +2,11 @@
 
 **`Estudante de Ciência da Computação e Matemática | Desenvolvedor de Software`**
 
-Sou estudante de Ciência da Computação (UNINASSAU) e Matemática (UFCG) com foco em desenvolvimento de software, construindo minhas habilidades por meio de projetos pessoais, trabalhos acadêmicos e experiência prática. Trabalho com tecnologias como Java, React, JavaScript, TypeScript, Python, Docker, MySQL e Git/GitHub.
+Sou estudante de Ciência da Computação na UNINASSAU e de Matemática na UFCG. Aprendo mais construindo do que lendo, e foi nos projetos da faculdade e nos que eu monto por conta que juntei Java, React, JavaScript, TypeScript, Python, Docker, MySQL e Git/GitHub.
 
-Coloquei essas habilidades em prática em projetos como o **labAt01** — implantação de uma aplicação em contêineres Docker, com duas réplicas da aplicação atrás de um balanceador Nginx e teste de tolerância a falhas —, no **Estoque-app** — sistema web de controle de estoque com Node.js, Express e MongoDB, incluindo autenticação, CRUD e movimentação de estoque — e no hackathon **Agents4Good**, onde atuei no frontend do **Susi** usando React, Next.js, TypeScript, Tailwind CSS e WebSocket. Gosto de aprender construindo coisas, resolvendo problemas e trabalhando com outras pessoas — ainda estou no início da carreira, por isso busco constantemente oportunidades de aprender com desenvolvedores mais experientes e melhorar a forma como escrevo e organizo código.
+No labAt01 eu subi uma aplicação em Docker com duas réplicas atrás de um balanceador Nginx e testei o que acontece quando uma delas cai. No Estoque-app escrevi um sistema de controle de estoque com Node.js, Express e MongoDB, com login, cadastro e movimentação de itens. No hackathon Agents4Good fui do lado do frontend do Susi, com React, Next.js, TypeScript, Tailwind e WebSocket. O que eu gosto mesmo é de resolver problema com gente que sabe mais, então procuro feedback de quem é mais experiente e continuo melhorando como escrevo e organizo código. Ainda estou começando na carreira.
 
-Atualmente buscando minha primeira oportunidade como **Estagiário em Desenvolvimento de Software** ou **Desenvolvedor Júnior**.
+Procuro minha primeira oportunidade como estagiário em desenvolvimento de software ou desenvolvedor júnior.
 
 <p align="left">
     <a href="https://www.linkedin.com/in/gabrielventurad">
@@ -71,7 +71,7 @@ Atualmente buscando minha primeira oportunidade como **Estagiário em Desenvolvi
 
 <br/>
 
-## 💻 Sobre Mim
+## 💻 Sobre mim
 
 <table>
 <tr>
@@ -88,10 +88,10 @@ const gabriel = {
   procurando: "Estágio em Desenvolvimento de Software / Desenvolvedor Júnior",
 
   projetos: [
-    "labAt01 — Docker, Compose e Nginx com balanceamento de carga",
-    "Estoque-app — Controle de estoque com Node.js, Express e MongoDB",
+    "labAt01: Docker, Compose e Nginx com balanceamento de carga",
+    "Estoque-app: Controle de estoque com Node.js, Express e MongoDB",
     "Aplicações Web",
-    "Susi — Hackathon Agents4Good (Frontend)"
+    "Susi: Hackathon Agents4Good (Frontend)"
   ],
 
   aprendendo: [
